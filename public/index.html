@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/css/style.css"><script src="/js/theme.js"></script>
+<title>Adelakun Sunday Richard | Web Developer, IT Support, Computer Instructor</title>
+<meta name="description" content="Portfolio of Adelakun Sunday Richard, a web developer, IT support and computer instructor in Lagos, Nigeria.">
+<meta property="og:title" content="Adelakun Sunday Richard | Portfolio">
+<meta property="og:description" content="Websites, IT support and computer training.">
+<meta property="og:type" content="website">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="#top">ASR</a>
+  <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav id="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a><button id="theme">Dark mode</button></nav>
+</header>
+<main id="main">
+  <section class="hero" id="top">
+    <p>Hello, I am</p>
+    <h1>Adelakun Sunday Richard</h1>
+    <p class="role">Web Developer | IT Support | Computer Instructor</p>
+    <a class="btn" href="#contact">Contact me</a>
+    <a class="btn alt" href="/files/cv.pdf" download="Adelakun Sunday Richard CV.pdf">Download CV</a>
+  </section>
+  <section id="about"><h2>About</h2>
+    <p>I have over five years' experience building websites, teaching computer skills and providing basic IT support. I hold a B.Sc. in Computer Science (Second Class Upper) from Ekiti State University. I am reliable, I communicate clearly and I learn new tools quickly.</p></section>
+  <section id="skills"><h2>Skills</h2><div id="skill-list" class="grid" aria-live="polite">Loading...</div></section>
+  <section id="experience"><h2>Experience</h2><div id="experience-list" aria-live="polite">Loading...</div></section>
+  <section id="projects"><h2>Projects</h2><div id="filters" class="chips"></div><div id="project-list" class="grid" aria-live="polite">Loading...</div></section>
+  <section id="contact"><h2>Contact</h2>
+    <p>Email <a href="mailto:adelakunsundayrichard@gmail.com">adelakunsundayrichard@gmail.com</a> or send a message below.</p>
+    <form id="contact-form">
+      <label>Name<input name="name" required maxlength="100" autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required maxlength="200" autocomplete="email"></label>
+      <label>Subject<input name="subject" required maxlength="150"></label>
+      <label>Message<textarea name="message" rows="5" required minlength="10" maxlength="3000"></textarea></label>
+      <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn">Send message</button>
+      <p id="status" role="status"></p>
+    </form></section>
+</main>
+<footer>© Adelakun Sunday Richard · Lagos, Nigeria</footer>
+<script src="/js/main.js"></script>
+</body></html>

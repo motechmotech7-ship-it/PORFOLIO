@@ -1,0 +1,31 @@
+{
+  "name": "adelakun-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "1. Install Node.js 22 or later from nodejs.org. 2. Open this folder in VS Code, then open a terminal. 3. `npm install` 4. Copy `.env.example` to `.env`, then set SESSION_SECRET, ADMIN_USERNAME and ADMIN_PASSWORD. 5. `npm run init-db` 6. `npm run create-admin` 7. `npm start`, then open http://localhost:3000 (admin: http://localhost:3000/admin)",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "init-db": "node db/init.js",
+    "create-admin": "node scripts/create-admin.js",
+    "test": "node --test tests/app.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "express-session": "^1.19.0",
+    "helmet": "^9.0.0",
+    "multer": "^2.5.0"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
